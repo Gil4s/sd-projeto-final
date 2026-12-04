@@ -1,0 +1,45 @@
+{
+  "id": "https://guilhermeag.grupo-06.sd.ufersa.dev.br/",
+  "name": "TaskCloud — Quadro Kanban na Nuvem",
+  "short_name": "TaskCloud",
+  "description": "Quadro Kanban de tarefas em arquitetura distribuída de 3 camadas na AWS (Amplify, Route 53, ACM, Cognito, API Gateway, Lambda e DynamoDB).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop-kanban.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Quadro Kanban TaskCloud na AWS"
+    }
+  ]
+}
